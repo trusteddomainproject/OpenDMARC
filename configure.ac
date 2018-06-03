@@ -581,7 +581,6 @@ AC_CONFIG_FILES([ Makefile
 		contrib/service/opendmarc.service
 	contrib/spec/Makefile
 		contrib/spec/opendmarc.spec
-	db/Makefile
 	libopendmarc/Makefile
 		libopendmarc/dmarc.h
 	libopendmarc/tests/Makefile
