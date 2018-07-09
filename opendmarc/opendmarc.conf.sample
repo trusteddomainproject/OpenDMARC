@@ -199,14 +199,6 @@
 #
 # DMARCbisIgnorePct false
 
-##  DNSTimeout (integer)
-##  	default 5
-##
-##  Sets the DNS timeout in seconds.  A value of 0 causes an infinite wait.
-##  (NOT YET IMPLEMENTED)
-#
-# DNSTimeout 5
-
 ##  EnableCoredumps { true | false }
 ##  	default "false"
 ##
