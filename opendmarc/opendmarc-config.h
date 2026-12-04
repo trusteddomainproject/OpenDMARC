@@ -29,7 +29,6 @@ struct configdef dmarcf_config[] =
 	{ "DMARCbisWalkMode",		CONFIG_TYPE_STRING,	FALSE },
 	{ "DMARCbisWalkModeFallback",	CONFIG_TYPE_STRING,	FALSE },
 	{ "DMARCbisIgnorePct",		CONFIG_TYPE_BOOLEAN,	FALSE },
-	{ "DNSTimeout",			CONFIG_TYPE_INTEGER,	FALSE },
 	{ "DomainWhitelist",		CONFIG_TYPE_STRING,	FALSE },
 	{ "DomainWhitelistFile",	CONFIG_TYPE_STRING,	FALSE },
 	{ "DomainWhitelistSize",	CONFIG_TYPE_INTEGER,	FALSE },
