@@ -110,7 +110,6 @@ opendmarc_tld_read_file(char *path_fname, char *commentstring, char *drop, char 
 	FILE *	fp;
 	u_char 	buf[BUFSIZ];
 	char *	cp;
-	int	nlines=0;
 	int	ret;
 	u_char	revbuf[MAXDNSHOSTNAME];
 	int	adddot;
@@ -190,7 +189,6 @@ got_xn:
 
 		if (opendmarc_hash_lookup(hashp, (char *)revbuf, (void *)revbuf, strlen((char *)revbuf)) == NULL)
 			return 1;
-		nlines++;
 	}
 	(void) fclose(fp);
 
